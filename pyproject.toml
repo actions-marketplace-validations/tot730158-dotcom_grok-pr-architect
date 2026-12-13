@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "grok-pr-architect"
-version = "0.1.0"
+version = "0.1.1"
 description = "AI-powered Pull Request Architect, Security Reviewer & Changelog Generator powered by xAI Grok"
 readme = "README.md"
 requires-python = ">=3.10"
